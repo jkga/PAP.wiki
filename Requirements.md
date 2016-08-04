@@ -1,4 +1,3 @@
-## PAP Requirements
 Every PAP Headers must contain a required information before it could be processed by the server. This
 will serve as the credential for both nodes as illustrated on figure bellow. 
 
