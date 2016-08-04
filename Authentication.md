@@ -4,7 +4,7 @@ header using standard HTTP method as stated on PAP Headers section. Requirements
 needed during the process and must be done on the very first stage to establish a secure session with
 both nodes. PAP Auth Handshake including its requirements is shown below. 
 
-
+![PAP Auth Request](https://lh3.googleusercontent.com/ZtjYqbVu9wu0NsU54FwbEJNffvlnFGCO3l0VCV9GPWCAxc-fgAikHigIDhJ_XxnifRdG6MP0UHjJBCtnsI4Nqck8mhZBQuZEFcZASr6m_CxtDlIWwS4mEtqXQaUik8UdXuGerYOyf1WdskOy9NuycvxxHZ2_m0RizuW8b8TacwDK3aIQOlLzm9fTOkprXdD17M1mUrGYwPThBV96TDgugx_C3L_Fq0DGwS6HrEwV6RJ0rKLF45C7TOxfXzJGxZXAkb38lo1ZvtKqZTPJoz6p1BuognnFQbVie-2Qmqcuk4AG50XPnPTAppjW63K5WvF9edpD9Balt7k_lnpGhzsqGof4Fj2BnOQLBKLSYqsjC6cSCy9AXHzZ5CeFcmYOA7Y2dq54z6DgSGFDpTgo6YrvaLIIl7LOedQnabt6nSomsMqKHCygjbhDHFrYm7eXxhEU_YDOLzcHVRCBXEhPqtD29JS9fMfE6ehT19ZruASMgZm_xTY7g91kVP9zCGIJh9YCSh1bxNuzasJOn9jZpHDio9pM4QhVzMIOpKQoNdJ5Dqr5cKWZciHfyPMDhWE6QLd7tZ2sne1hS16oVFPAnYIkZ9FUWvT-Qzw=w585-h279-no)
 
 
 Server may supply X-PAP-Auth value with application name or any preferred value which describes
