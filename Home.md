@@ -43,7 +43,7 @@ modify a file without permission. In essence, this provides additional security 
 ![PAP flow](https://lh3.googleusercontent.com/zyi34iD_uKf8v--fEyeZiMM_Edy2R-H3wmyYEWAzfdU6NvY8SXS_ZBgHcyfPnsElZSC6bRU5wIynfc6mKRWAWNaigG3iFI9n9GXi2tsSNXKyJTErUpj6nm0tjSf8SNYqk3gJUY_P114e6q4ERWYgg6NKLOHnLWM63oBbot8TkvOrRPGmB_WY7ZagLlQLFQjEPtb25GMrLxjOSUrCAFsp9KBO_rxnJs9XpiOzOPMhcY3sIuD9VWkkdIKC00DL0JocyXcaW78QuBxt_of7dsrwSlasV7627cKHZd-6UjlaqJM02N2P4ElSu-dGhkert08-elloLnsuXDmYqBtQyB0Emfah1QXqeeizjPia2VyVGcr_nyXAbXPnvPRKoKR21l6tY41N29n9TAHj0RnityCIcEotOhFplK1eMmUAA3RhFr0Cs1D35wIrqyeY6Prco5i1LBDp5S5OZ0IpzvmA5DvjVaG_Z7QfxnmXerkHlr__M-Lj0X5jFnfL_XfZS8o5jQEocFTgaICDAHkQVmw108RmXvYLyMOrHu4Y1yYgMMQFfnrOpNED2PK6648UQWnyFRbrOWBa_GqDUQeCZr6iCFqQPwbs8NCYmK8=w787-h607-no)
 
 ## PAP overview
-PAP was designed to authenticate sub systems securely isolating them from outside connection. It is use
+PAP is designed to authenticate sub systems securely isolating them from outside connection. It is use
 mainly for exchanging resources of associated systems under a limited permission. Thus, it is best suited
 for an organization or structure in which closed authentication is required. It may also be used for a
 single sign on method attuned with other Authentication protocol. 
