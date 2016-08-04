@@ -90,4 +90,23 @@ its value against the actual key from the application.
 
 ### SESSION ID
 This is a unique connection identifier to allow the application to connect to the server within a period of
-time with a specific permission in which tasks it could only perform. This will make sure that
+time with a specific permission in which tasks it could only perform. This will make sure that authentication key is used once or as needed. It is usually a generated primary key from database as a result of storing the token and pre-computed key along with its expiration. The process were listed below to be more specific on how to generate a session id. 
+
+![PAP Auth Request](https://lh3.googleusercontent.com/ZtjYqbVu9wu0NsU54FwbEJNffvlnFGCO3l0VCV9GPWCAxc-fgAikHigIDhJ_XxnifRdG6MP0UHjJBCtnsI4Nqck8mhZBQuZEFcZASr6m_CxtDlIWwS4mEtqXQaUik8UdXuGerYOyf1WdskOy9NuycvxxHZ2_m0RizuW8b8TacwDK3aIQOlLzm9fTOkprXdD17M1mUrGYwPThBV96TDgugx_C3L_Fq0DGwS6HrEwV6RJ0rKLF45C7TOxfXzJGxZXAkb38lo1ZvtKqZTPJoz6p1BuognnFQbVie-2Qmqcuk4AG50XPnPTAppjW63K5WvF9edpD9Balt7k_lnpGhzsqGof4Fj2BnOQLBKLSYqsjC6cSCy9AXHzZ5CeFcmYOA7Y2dq54z6DgSGFDpTgo6YrvaLIIl7LOedQnabt6nSomsMqKHCygjbhDHFrYm7eXxhEU_YDOLzcHVRCBXEhPqtD29JS9fMfE6ehT19ZruASMgZm_xTY7g91kVP9zCGIJh9YCSh1bxNuzasJOn9jZpHDio9pM4QhVzMIOpKQoNdJ5Dqr5cKWZciHfyPMDhWE6QLd7tZ2sne1hS16oVFPAnYIkZ9FUWvT-Qzw=w585-h279-no)
+
+* GET app’s info having the same app ID and token
+* Generate TOKEN using a defined algorithm and salt TOKEN=HASH_ALGORITHM (TOKEN+TIME+SALT);
+* Generate pre-computed key using the token above. This token must match against the key from the Application
+* STORE the data to the database including the application mode and expiration time (usually how many seconds the session will be valid)
+* Get the return session ID from the database.
+* Send to application in system defined format <json,xml,txt>
+
+
+In a session based authorization, an application can create a split session for reading and writing
+content by authenticating an app using X-PAP-CONTENT header and specifying appropriate request
+method. Please refer to Mode section for more info.
+
+### Resource ID
+It contains the user id in which the username and password matched and if authentication includes
+Grant option. This must not be included in any regular authentication to avoid confusion with the actual
+resources and the requested resource.
