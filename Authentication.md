@@ -48,6 +48,8 @@ mode must be expired within a short period of time nor be re-authenticated even 
 
 
 
+
+
 ## Authentication Response
 Any response coming from the PAP server contains header with X-PAP-Response. It does not indicate if
 authentication is successful or an error has been encountered. However, it will respond with a session ID
