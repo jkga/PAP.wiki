@@ -29,4 +29,3 @@ header.
 ### Resource ID
 This should contain a unique identifier to access the protected resources. It may contain user ID,
 filename, etc. . . .
-PAP Authentication 
