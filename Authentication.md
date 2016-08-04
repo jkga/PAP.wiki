@@ -25,11 +25,6 @@ Application must not use MODE using grant option because session must be created
 in which Grant was created solely to authorize and not to modify any resources. Application may send
 authorization request with mode requirement by appending ‘mode’ with its value on the requirements.
 
-**With Mode**
-
-    {app_id:’app_id_value’, token:’public_token’, ’mode’:700}
-
-
 ### MODE
 
 By default, authentication will be set to read-only which allows the system to get the data using POST
@@ -40,6 +35,12 @@ valid for long period of time or depending upon the system requirements.
 To make the session in read/write mode, specify the mode to 444. (Refer to Linux file permission) which
 allows an application to use other request method other than POST. As a rule of thumb, sessions in this
 mode must be expired within a short period of time nor be re-authenticated even if running in SSL.
+
+
+**With Mode**
+
+    {app_id:’app_id_value’, token:’public_token’, ’mode’:700}
+
 
 
 ###### Note: Server and application use JSON as the standard format to exchange data but may also use different format depending upon the system requirements.######
