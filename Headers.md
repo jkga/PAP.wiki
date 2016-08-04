@@ -1,4 +1,3 @@
-## PAP Headers
 During the handshake process, a valid PAP headers must be specified to identify what type of request
 should be processed by the server and it could be classified by using these HTTP headers as follows:
 
