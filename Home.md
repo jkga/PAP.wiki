@@ -40,4 +40,4 @@ Moreover, PAP use standard HTTP request method for sending and receiving resourc
 created in these handshakes could be either read or read/write which prohibits the application to
 modify a file without permission. In essence, this provides additional security in writable resources.
 
-![PAP flow](https://www.dropbox.com/s/etpj2wzw3w9konu/abstract.png?dl=0)
+![PAP flow](https://www.dropbox.com/s/etpj2wzw3w9konu/abstract.png)
