@@ -1,4 +1,4 @@
-PAP Handshake
+## PAP Handshake
 
 Connecting from Server-Server or Server-Application requires only two way handshake in order to fetch
 or create a valid resources. These handshakes ensure that the connection is safe from unauthorized
