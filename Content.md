@@ -31,7 +31,7 @@ not allowed to fetch any resources from the server. An appropriate request metho
 containing a valid session ID, KEY and RESOURCE ID should be utilized. However, POST method must still
 be used to fetch data from the server and appending the resource ID in URL is required.
 
-    Example URL. http://www.example.com?resource_id=125
+    Example URL. [http://www.example.com?resource_id=125](/#)
 
 Resource ID usually act as unique identifier of resources in the server. It may be a temporary filename
 referencing to a temporary account, a phone number etc...
