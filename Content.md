@@ -3,7 +3,7 @@ key as illustrated on fig 1.x PAP authentication response.
 
 **Generating Access Key**
 Using the same scenario on PAP Authentication section, the same algorithm on generating precomputed
-key must be utilized to create an exact key that will match on the server. Taken from the example above, Key has been generated using this algorithm:
+key must be utilized to create an exact key that will match on the server. Taken from the example from PAP Authentication, Key has been generated using this algorithm:
 
     KEY= sha1(TOKEN +YOUR_SALT );
 
