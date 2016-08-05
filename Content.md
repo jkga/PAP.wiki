@@ -1,27 +1,28 @@
-This handshake needs the session identification and a token from the server to generate the required
-key to access shared and private resources as illustrated on fig 1.x PAP authentication response.
+This handshake needs the session ID and a token from the server to generate the required
+key as illustrated on fig 1.x PAP authentication response.
 
 **Generating Access Key**
 Using the same scenario on PAP Authentication section, the same algorithm on generating precomputed
-key must be utilized to create an exact key to be sent to the server through X-PAP-Content
-header. Taken from the example above, Key has been generated using this algorithm:
+key must be utilized to create an exact key that will match on the server. Taken from the example above, Key has been generated using this algorithm:
 
     KEY= sha1(TOKEN +YOUR_SALT );
+
+
 
 ######Note: This key has been computed before an application received the token, therefore, it must be computed exactly what the server does to match with the pre-computed key.The salt must be kept private at any cost and should not be routed in a network. Doing so will make your resources at risk and might result to data theft or loss.######
 
 
 ### Filtering incoming resources
 To make sure that response that will be received is coming from the real server and has not been
-altered or fraud, application can compute the pre-computed token using the same algorithm in
+altered,tampered or fraud, application can compute another token using the same algorithm in
 generating pre-computed key. Then, the token along with the resource from the server should match
-exactly with the pre-computed token
+exactly with this newly created token
 
     PRECOMPUTED_TOKEN= sha1(KEY + YOUR_SALT );
 
 
 This method allows the application not only to authenticate but also to check the integrity of data it
-receive. If it doesn’t match with the token, application could simply ignore the resource received or
+receive. If it doesn’t match with the token, application could simply ignore the resource received and
 immediately close the session.
 
 
@@ -31,7 +32,7 @@ not allowed to fetch any resources from the server. An appropriate request metho
 containing a valid session ID, KEY and RESOURCE ID should be utilized. However, POST method must still
 be used to fetch data from the server and appending the resource ID in URL is required.
 
-    Example URL. [http://www.example.com?resource_id=125](/#)
+    Example URL. [http://www.example.com?resource_id=125](http://www.example.com?resource_id=125)
 
 Resource ID usually act as unique identifier of resources in the server. It may be a temporary filename
 referencing to a temporary account, a phone number etc...
