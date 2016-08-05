@@ -1,5 +1,5 @@
 ## Authentication Request
-To establish a connection to the server,application must create the first handshake using the XPAP-Auth
+To establish a connection to the server,application must create the first handshake using the X-PAP-Auth
 header and standard HTTP method as stated on PAP Headers section.It must contain a valid requirements in JSON or any preferred format to be identified and authenticated by the server. PAP Auth Handshake along with the requirements are shown below. 
 
 ![PAP Auth Request](https://lh3.googleusercontent.com/ZtjYqbVu9wu0NsU54FwbEJNffvlnFGCO3l0VCV9GPWCAxc-fgAikHigIDhJ_XxnifRdG6MP0UHjJBCtnsI4Nqck8mhZBQuZEFcZASr6m_CxtDlIWwS4mEtqXQaUik8UdXuGerYOyf1WdskOy9NuycvxxHZ2_m0RizuW8b8TacwDK3aIQOlLzm9fTOkprXdD17M1mUrGYwPThBV96TDgugx_C3L_Fq0DGwS6HrEwV6RJ0rKLF45C7TOxfXzJGxZXAkb38lo1ZvtKqZTPJoz6p1BuognnFQbVie-2Qmqcuk4AG50XPnPTAppjW63K5WvF9edpD9Balt7k_lnpGhzsqGof4Fj2BnOQLBKLSYqsjC6cSCy9AXHzZ5CeFcmYOA7Y2dq54z6DgSGFDpTgo6YrvaLIIl7LOedQnabt6nSomsMqKHCygjbhDHFrYm7eXxhEU_YDOLzcHVRCBXEhPqtD29JS9fMfE6ehT19ZruASMgZm_xTY7g91kVP9zCGIJh9YCSh1bxNuzasJOn9jZpHDio9pM4QhVzMIOpKQoNdJ5Dqr5cKWZciHfyPMDhWE6QLd7tZ2sne1hS16oVFPAnYIkZ9FUWvT-Qzw=w585-h279-no)
