@@ -26,7 +26,7 @@ Here are the following benefits in using PAP:
 
 
 ## Objective
-Personal Authentication Protocol (PAP) aims to provide secure authentication for sharing protected resources by exchanging unique access key to establish a secured connection with proper permission to be valid within a
+Personal Authentication Protocol (PAP) aims to provide secure authentication for sharing protected resources by exchanging unique access key to establish a secured connection with proper permission that will be valid only within a
 certain period of time. 
 
 
