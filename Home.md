@@ -31,7 +31,7 @@ certain period of time.
 
 
 ## Overview
-PAP works by creating a two way handshake from application to server by exchanging credentials to generate required token used in generating key to access protected resources.This key is stored in the server that must be equivalent against the key from the application. Generating key are both done in a server which require the same algorithm to succeed.    
+PAP works by creating a two way handshake from application to server by exchanging credentials to generate required token used in generating key to access protected resources.This key is stored in the server that must be equivalent against the key from the application. Generating key are both done in server and application which require the same algorithm to succeed.    
 
 Moreover, PAP use standard HTTP request method for sending and receiving resources. Sessions
 created in these handshakes could be either read or read/write which prevent the application to
